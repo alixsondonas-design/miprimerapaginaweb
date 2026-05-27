@@ -1,0 +1,144 @@
+header{
+    background-color: #e8a4b5;
+    color: #F7CCD3;
+    text-align: center;
+    padding: 30px 20px;
+    border-bottom: 3px solid #F7CCD3;
+    
+    }
+
+
+header .logo{
+max-height: 130px;
+margin: bottom 50px;
+display: block;
+margin-left: auto;
+margin-right: auto;
+
+}
+
+
+header h1{
+    letter-spacing: 3px;
+    font-family: fantasy;
+    font-size: 3.5rem;
+    margin: 0;
+    text-transform: uppercase;
+}
+
+
+header p{
+    color: #fffceb;
+    font-style: italic;
+    font-size: 1.1rem;
+    margin-top: 5px;
+}
+
+
+body{
+    color:#fffceb;
+    background-color:#fffceb;
+    font-family: fantasy;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+
+    background-image:
+    radial-gradient(#8d242455 2px, transparent 2px);
+    background-size: 30px 30px;
+
+    cursor: url('img/cursor.cur') 0 0, auto;
+}
+
+
+main{
+max-width: 800px;
+margin: 40px auto;
+padding: 0 20px;
+}
+
+section{
+background-color:#7C9449;
+padding: 25px;
+margin-bottom: 30px;
+border-radius: 8px;
+border-left: 5px solid #F7CCD3;
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.7);
+overflow: hidden;
+}
+
+@font-face {
+        font-family: 'coolvetica';
+        src: url(fonts/CoolveticaRg.otf) format("opentype");
+    }
+
+@font-face {
+        font-family: 'bubble2';
+        src: url(fonts/BubbleboddyNeue-ThinTrial.ttf) format("truetype");
+    }
+
+@font-face {
+        font-family: 'milky';
+        src: url(fonts/MilkyNice.otf) format("opentype");
+    }
+
+section h2{
+    color:#B5C56D;
+    margin-top: 0;
+    border-bottom:1px solid #B5C56D;
+    padding-bottom: 10px;
+    font-family: 'coolvetica';
+    font-size: 1.8rem;
+}
+
+section p{
+    margin-bottom: 15px;
+    font-size: 1rem;
+    color: #fffceb;
+    font-family: arial, sans-serif;
+}
+
+section img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 4px;
+}
+
+#carouselExample{
+    margin: 0  auto;
+    max-width: 40%;
+}
+
+footer{
+    text-align: center;
+    padding: 20px;
+    background-color: #365545;
+    color: #fffceb;
+    font-size: 0.9rem;
+    border-top: 1px solid #a7d492;
+    margin-top: 50px;
+
+}
+
+footer ul{
+    list-style-type: none;
+    font-family: bubble2;
+    padding-left: 20px;
+    margin: 10px;
+}
+
+footer ul li{
+    margin-bottom: 10px;
+}
+
+footer a{
+    color: #fffceb;
+    text-decoration: none;
+}
+
+footer a:hover{
+    color:#F7CCD3;
+}
+
